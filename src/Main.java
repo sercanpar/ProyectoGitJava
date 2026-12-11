@@ -4,6 +4,7 @@ public class Main {
         int resultado = sumar (3,5);
         System.out.println("La suma es " + resultado);
 }
-public static int sumar (int a, int b ){
+public static int sumar (int a, int b ) {
+        return a+b;
     }
 }
